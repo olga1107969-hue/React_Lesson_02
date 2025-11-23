@@ -7,7 +7,7 @@ function SimpsonsCard({ firstName, lastName, job, hobby, avatar }) {
   // До деструктуризации props в аргументе SimpsonsCard
   // console.log(props);
   // const { firstName, lastName, job, hobby, avatar } = props;
-
+console.log("Avatar URL:", avatar);
   return (
     <div className="card">
       <img className="avatar" src={avatar} alt="User Avatar" />
