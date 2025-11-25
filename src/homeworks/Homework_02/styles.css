@@ -1,0 +1,8 @@
+.homework02_page_wrapper {
+  display: flex;
+  flex: 1;
+  padding: 40px;
+  gap: 40px;
+  justify-content: center;
+  background-color: rgb(18, 18, 68);
+}
